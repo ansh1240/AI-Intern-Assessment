@@ -1,0 +1,4 @@
+task_type,duration_min
+model_training,130
+data_collection,95
+data_cleanup,60
